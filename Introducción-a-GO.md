@@ -3,4 +3,4 @@ Bienvenido a esta sección, dónde el objetivo es crear una pequeña guía para 
 
 Os dejo una serie de documentos y ejemplos para trabajar con GO:
 
-[Motivación e inicio](1.-Motivación-e-inicio)
+[Motivación e inicio](1.-Motivación-e-Instalación)
